@@ -1,4 +1,4 @@
 # Bem vindo ao Viajá ☁️
 
-## Sobre nós
+### Sobre nós
 Somos um time que quer fazer a diferença
